@@ -1,0 +1,16 @@
+{
+  "source": "@bolgariarenda",
+  "captured_at": "2026-11-30T11:15:22+00:00",
+  "primary_message_id": 65394,
+  "latest_message_id": 65402,
+  "grouped_id": 14368298574338778,
+  "message_ids": [65394, 65395, 65396, 65397, 65398, 65399, 65400, 65401, 65402],
+  "caption_message_id": 65394,
+  "media": {
+    "photos": 9,
+    "videos": 0,
+    "note": "Album of 9 photos; caption is on the earliest album message (65394), latest message (65402) has empty text."
+  },
+  "listing_text_fixture": "latest_listing.txt",
+  "non_listing_text_fixture": "non_listing.txt"
+}
